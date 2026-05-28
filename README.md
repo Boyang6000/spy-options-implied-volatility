@@ -13,12 +13,13 @@ This repository contains a Math 5010 project analyzing SPY option implied volati
 - `figures/volatility_smile_puts.png`: Put-option implied volatility smile plot.
 - `docs/GR5010-Proposal.pdf`: Original project proposal.
 - `docs/project.md`: Short project summary.
-- `final-report/Math5010_SPY_Options_Report.docx`: Final written report.
+- `final-report/Math5010_SPY_Options_Report.pdf`: Final written report in PDF format.
+- `final-report/Math5010_SPY_Options_Report.docx`: Editable Word version of the final written report.
 - `reports/slides/Math5010_SPY_Options_IV_Smile.pptx`: Final presentation slides.
 
 ## Final Report
 
-[Math5010_SPY_Options_Report.docx](final-report/Math5010_SPY_Options_Report.docx)
+[Math5010_SPY_Options_Report.pdf](final-report/Math5010_SPY_Options_Report.pdf)
 
 ## Project Overview
 
